@@ -129,4 +129,3 @@ mvn allure:serve
 
 После запуска Maven Surefire создаёт `target/surefire-reports/index.html`, текстовые и XML-отчёты. При запуске разных профилей в каталоге могут оставаться файлы от предыдущих запусков; для отчёта только по текущему запуску используйте, например, `mvn clean test`. Результат и количество пройденных/упавших тестов также отображаются в консоли Maven.
 
-Окружение проверки: macOS ARM64, JDK 25, Maven 3.10, Chrome 158, Appium 4.1 и UiAutomator2 10.12.3, Android Emulator API 37 (Android 17), Wikipedia `50625-r-2026-12-14` из Google Play. Проверочный запуск `mvn test`: 10 тестов, 0 ошибок, 0 пропусков.
