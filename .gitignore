@@ -1,4 +1,11 @@
 /target/
+/.allure/
+/allure-results/
+/allure-report/
+/test-output/
+/out/
 /.idea/
+/.vscode/
 *.iml
+*.log
 .DS_Store
